@@ -1,5 +1,5 @@
 # LIVE STATUS — auto-updated every 5 minutes
-> Last update: **2026-11-29 00:31:49 UTC**
+> Last update: **2026-11-29 00:36:49 UTC**
 
 ## Services
 | Service | Status |
@@ -33,10 +33,10 @@
 ## System
 | Metric | Value |
 |---|---|
-| RAM used | 4.71 GB / 32.86 GB (14%) |
+| RAM used | 4.46 GB / 32.86 GB (14%) |
 | CPU | 6.3% |
 | Disk used | 167.6 GB / 322.3 GB (54%) |
-| Uptime | up 32 weeks, 1 day, 18 hours, 56 minutes |
+| Uptime | up 32 weeks, 1 day, 19 hours, 1 minute |
 
 ## Recent markers
 - `2026-11-29T00:30:26` **transcription_done** — 1.Upper_Body_Techniques.mp4 complete (55/13)
@@ -59,14 +59,14 @@
 
 ## Queue log (last 10 lines)
 ```
-2026-11-29 00:30:25,982  INFO      Transcription queue manager started
-2026-11-29 00:30:25,984  INFO      Startup scan: 13 untranscribed video(s) found, 13 new entry/entries added to queue
-2026-11-29 00:30:25,984  INFO      START  nrt/1.Upper_Body_Techniques.mp4  (525 MB)
-2026-11-29 00:30:25,985  INFO      Using existing segments for 1.Upper_Body_Techniques.mp4: 4 parts
-2026-11-29 00:30:25,985  INFO      Transcribing 4 segments for 1.Upper_Body_Techniques.mp4
-2026-11-29 00:30:26,242  INFO      DONE   nrt/1.Upper_Body_Techniques.mp4  (0s, 4 segments)
-2026-11-29 00:30:26,243  WARNING   Transcript not found for ingestion: /root/medical-rag/data/transcripts/1.Upper_Body_Techniques.json
-2026-11-29 00:30:26,372  INFO      Queue paused (pause flag set) — waiting 30s
-2026-11-29 00:30:56,372  INFO      Queue paused (pause flag set) — waiting 30s
-2026-11-29 00:31:26,373  INFO      Queue paused (pause flag set) — waiting 30s
+2026-11-29 00:31:56,373  INFO      Queue paused (pause flag set) — waiting 30s
+2026-11-29 00:32:26,374  INFO      Queue paused (pause flag set) — waiting 30s
+2026-11-29 00:32:56,374  INFO      Queue paused (pause flag set) — waiting 30s
+2026-11-29 00:33:26,375  INFO      Queue paused (pause flag set) — waiting 30s
+2026-11-29 00:33:56,375  INFO      Queue paused (pause flag set) — waiting 30s
+2026-11-29 00:34:26,375  INFO      Queue paused (pause flag set) — waiting 30s
+2026-11-29 00:34:56,376  INFO      Queue paused (pause flag set) — waiting 30s
+2026-11-29 00:35:26,376  INFO      Queue paused (pause flag set) — waiting 30s
+2026-11-29 00:35:56,377  INFO      Queue paused (pause flag set) — waiting 30s
+2026-11-29 00:36:26,377  INFO      Queue paused (pause flag set) — waiting 30s
 ```
