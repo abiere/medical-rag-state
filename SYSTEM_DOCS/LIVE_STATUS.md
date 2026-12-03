@@ -1,5 +1,5 @@
 # LIVE STATUS — auto-updated every 5 minutes
-> Last update: **2026-12-03 14:27:10 UTC**
+> Last update: **2026-12-03 14:32:14 UTC**
 
 ## Services
 | Service | Status |
@@ -33,17 +33,17 @@
 ## System
 | Metric | Value |
 |---|---|
-| RAM used | 3.76 GB / 32.86 GB (11%) |
-| CPU | 0.0% |
+| RAM used | 3.77 GB / 32.86 GB (12%) |
+| CPU | 0.1% |
 | Disk used | 184.6 GB / 322.3 GB (60%) |
-| Uptime | up 32 weeks, 6 days, 8 hours, 51 minutes |
+| Uptime | up 32 weeks, 6 days, 8 hours, 56 minutes |
 
 ## Recent markers
-- `2026-12-03T14:26:40` **queue_empty** — All 13 videos transcribed
-- `2026-12-03T14:26:40` **transcription_done** — NRT_Sports_Specific_or_Universal_Reset.mp4 complete (55/13)
-- `2026-12-03T14:26:40` **ingest_failed** — NRT_Sports_Specific_or_Universal_Reset.mp4 ingest FAILED
-- `2026-12-03T14:26:40` **transcription_done** — NRT_Fascial_Activation_Application_Method.mp4 complete (55/13)
-- `2026-12-03T14:26:40` **ingest_failed** — NRT_Fascial_Activation_Application_Method.mp4 ingest FAILED
+- `2026-12-03T14:31:46` **queue_empty** — All 13 videos transcribed
+- `2026-12-03T14:31:46` **transcription_done** — NRT_Sports_Specific_or_Universal_Reset.mp4 complete (55/13)
+- `2026-12-03T14:31:46` **ingest_failed** — NRT_Sports_Specific_or_Universal_Reset.mp4 ingest FAILED
+- `2026-12-03T14:31:46` **transcription_done** — NRT_Fascial_Activation_Application_Method.mp4 complete (55/13)
+- `2026-12-03T14:31:46` **ingest_failed** — NRT_Fascial_Activation_Application_Method.mp4 ingest FAILED
 
 ## Nightly Consistency
 ```
@@ -59,14 +59,14 @@
 
 ## Queue log (last 10 lines)
 ```
-2026-12-03 14:27:12,525  INFO      START  nrt/Everything_Reset_Sequence_-_Part_4.mp4  (690 MB)
-2026-12-03 14:27:12,526  INFO      Using existing segments for Everything_Reset_Sequence_-_Part_4.mp4: 3 parts
-2026-12-03 14:27:12,526  INFO      Transcribing 3 segments for Everything_Reset_Sequence_-_Part_4.mp4
-2026-12-03 14:27:12,700  INFO      DONE   nrt/Everything_Reset_Sequence_-_Part_4.mp4  (0s, 3 segments)
-2026-12-03 14:27:12,701  WARNING   Transcript not found for ingestion: /root/medical-rag/data/transcripts/Everything_Reset_Sequence_-_Part_4.json
-2026-12-03 14:27:12,830  INFO      START  nrt/Everything_Reset_Sequence_-_Part_5.mp4  (618 MB)
-2026-12-03 14:27:12,831  INFO      Using existing segments for Everything_Reset_Sequence_-_Part_5.mp4: 3 parts
-2026-12-03 14:27:12,831  INFO      Transcribing 3 segments for Everything_Reset_Sequence_-_Part_5.mp4
-2026-12-03 14:27:13,008  INFO      DONE   nrt/Everything_Reset_Sequence_-_Part_5.mp4  (0s, 3 segments)
-2026-12-03 14:27:13,009  WARNING   Transcript not found for ingestion: /root/medical-rag/data/transcripts/Everything_Reset_Sequence_-_Part_5.json
+2026-12-03 14:32:17,231  INFO      START  nrt/1.Upper_Body_Techniques.mp4  (525 MB)
+2026-12-03 14:32:17,231  INFO      Using existing segments for 1.Upper_Body_Techniques.mp4: 4 parts
+2026-12-03 14:32:17,231  INFO      Transcribing 4 segments for 1.Upper_Body_Techniques.mp4
+2026-12-03 14:32:17,502  INFO      DONE   nrt/1.Upper_Body_Techniques.mp4  (0s, 4 segments)
+2026-12-03 14:32:17,503  WARNING   Transcript not found for ingestion: /root/medical-rag/data/transcripts/1.Upper_Body_Techniques.json
+2026-12-03 14:32:17,633  INFO      START  nrt/2021_Demos_Finding_and_Fixing_the_Glitch__Sports_Specific_Reset__and_Advanced_SC.mp4  (1060 MB)
+2026-12-03 14:32:17,634  INFO      Using existing segments for 2021_Demos_Finding_and_Fixing_the_Glitch__Sports_Specific_Reset__and_Advanced_SC.mp4: 2 parts
+2026-12-03 14:32:17,634  INFO      Transcribing 2 segments for 2021_Demos_Finding_and_Fixing_the_Glitch__Sports_Specific_Reset__and_Advanced_SC.mp4
+2026-12-03 14:32:17,767  INFO      DONE   nrt/2021_Demos_Finding_and_Fixing_the_Glitch__Sports_Specific_Reset__and_Advanced_SC.mp4  (0s, 2 segments)
+2026-12-03 14:32:17,768  WARNING   Transcript not found for ingestion: /root/medical-rag/data/transcripts/2021_Demos_Finding_and_Fixing_the_Glitch__Sports_Specific_Reset__and_Advanced_SC.json
 ```
