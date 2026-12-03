@@ -1,11 +1,11 @@
 # LIVE STATUS — auto-updated every 5 minutes
-> Last update: **2026-12-03 00:12:09 UTC**
+> Last update: **2026-12-03 00:17:11 UTC**
 
 ## Services
 | Service | Status |
 |---|---|
 | medical-rag-web | ✅ active |
-| transcription-queue | ✅ active |
+| transcription-queue | ⚠️ activating |
 | book-ingest-queue | ❌ inactive |
 | ttyd | ✅ active |
 | qdrant | ✅ healthy |
@@ -26,24 +26,24 @@
 | Metric | Value |
 |---|---|
 | Current job | idle |
-| Queued | 0 |
+| Queued | 12 |
 | Done | 55 / 69 |
 | Vectors in nrt_video_transcripts | 250 |
 
 ## System
 | Metric | Value |
 |---|---|
-| RAM used | 3.75 GB / 32.86 GB (11%) |
-| CPU | 0.8% |
+| RAM used | 3.7 GB / 32.86 GB (11%) |
+| CPU | 4.9% |
 | Disk used | 184.5 GB / 322.3 GB (60%) |
-| Uptime | up 32 weeks, 5 days, 18 hours, 36 minutes |
+| Uptime | up 32 weeks, 5 days, 18 hours, 41 minutes |
 
 ## Recent markers
-- `2026-12-03T00:12:09` **queue_empty** — All 13 videos transcribed
-- `2026-12-03T00:12:09` **transcription_done** — NRT_Sports_Specific_or_Universal_Reset.mp4 complete (55/13)
-- `2026-12-03T00:12:09` **ingest_failed** — NRT_Sports_Specific_or_Universal_Reset.mp4 ingest FAILED
-- `2026-12-03T00:12:08` **transcription_done** — NRT_Fascial_Activation_Application_Method.mp4 complete (55/13)
-- `2026-12-03T00:12:08` **ingest_failed** — NRT_Fascial_Activation_Application_Method.mp4 ingest FAILED
+- `2026-12-03T00:17:11` **ingest_failed** — 1.Upper_Body_Techniques.mp4 ingest FAILED
+- `2026-12-03T00:16:41` **queue_empty** — All 13 videos transcribed
+- `2026-12-03T00:16:41` **transcription_done** — NRT_Sports_Specific_or_Universal_Reset.mp4 complete (55/13)
+- `2026-12-03T00:16:41` **ingest_failed** — NRT_Sports_Specific_or_Universal_Reset.mp4 ingest FAILED
+- `2026-12-03T00:16:40` **transcription_done** — NRT_Fascial_Activation_Application_Method.mp4 complete (55/13)
 
 ## Nightly Consistency
 ```
@@ -59,14 +59,14 @@
 
 ## Queue log (last 10 lines)
 ```
-2026-12-03 00:12:08,750  INFO      Transcribing 3 segments for NRT_Fascial_Activation_Application_Method.mp4
-2026-12-03 00:12:08,921  INFO      DONE   nrt/NRT_Fascial_Activation_Application_Method.mp4  (0s, 3 segments)
-2026-12-03 00:12:08,922  WARNING   Transcript not found for ingestion: /root/medical-rag/data/transcripts/NRT_Fascial_Activation_Application_Method.json
-2026-12-03 00:12:09,051  INFO      START  nrt/NRT_Sports_Specific_or_Universal_Reset.mp4  (957 MB)
-2026-12-03 00:12:09,052  INFO      Using existing segments for NRT_Sports_Specific_or_Universal_Reset.mp4: 2 parts
-2026-12-03 00:12:09,052  INFO      Transcribing 2 segments for NRT_Sports_Specific_or_Universal_Reset.mp4
-2026-12-03 00:12:09,186  INFO      DONE   nrt/NRT_Sports_Specific_or_Universal_Reset.mp4  (0s, 2 segments)
-2026-12-03 00:12:09,187  WARNING   Transcript not found for ingestion: /root/medical-rag/data/transcripts/NRT_Sports_Specific_or_Universal_Reset.json
-2026-12-03 00:12:09,316  INFO      Queue empty — 13 video(s) processed. Exiting.
-2026-12-03 00:12:09,380  INFO      Transcription queue manager done
+2026-12-03 00:17:13,662  INFO      START  nrt/How_to_Reset_23_More_Muscles.mp4  (412 MB)
+2026-12-03 00:17:13,663  INFO      Using existing segments for How_to_Reset_23_More_Muscles.mp4: 2 parts
+2026-12-03 00:17:13,663  INFO      Transcribing 2 segments for How_to_Reset_23_More_Muscles.mp4
+2026-12-03 00:17:13,799  INFO      DONE   nrt/How_to_Reset_23_More_Muscles.mp4  (0s, 2 segments)
+2026-12-03 00:17:13,800  WARNING   Transcript not found for ingestion: /root/medical-rag/data/transcripts/How_to_Reset_23_More_Muscles.json
+2026-12-03 00:17:13,929  INFO      START  nrt/Miraculous_Sequence_-_Part_1.mp4  (689 MB)
+2026-12-03 00:17:13,930  INFO      Using existing segments for Miraculous_Sequence_-_Part_1.mp4: 2 parts
+2026-12-03 00:17:13,930  INFO      Transcribing 2 segments for Miraculous_Sequence_-_Part_1.mp4
+2026-12-03 00:17:14,047  INFO      DONE   nrt/Miraculous_Sequence_-_Part_1.mp4  (0s, 2 segments)
+2026-12-03 00:17:14,048  WARNING   Transcript not found for ingestion: /root/medical-rag/data/transcripts/Miraculous_Sequence_-_Part_1.json
 ```
