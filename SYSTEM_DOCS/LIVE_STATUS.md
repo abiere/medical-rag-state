@@ -1,12 +1,12 @@
 # LIVE STATUS — auto-updated every 5 minutes
-> Last update: **2026-12-04 00:30:47 UTC**
+> Last update: **2026-12-04 00:35:47 UTC**
 
 ## Services
 | Service | Status |
 |---|---|
 | medical-rag-web | ✅ active |
-| transcription-queue | ⚠️ activating |
-| book-ingest-queue | ❌ inactive |
+| transcription-queue | ✅ active |
+| book-ingest-queue | ✅ active |
 | ttyd | ✅ active |
 | qdrant | ✅ healthy |
 | ollama | ✅ healthy |
@@ -26,17 +26,17 @@
 | Metric | Value |
 |---|---|
 | Current job | idle |
-| Queued | 0 |
+| Queued | 13 |
 | Done | 55 / 69 |
 | Vectors in nrt_video_transcripts | 250 |
 
 ## System
 | Metric | Value |
 |---|---|
-| RAM used | 3.62 GB / 32.86 GB (11%) |
-| CPU | 5.3% |
+| RAM used | 3.89 GB / 32.86 GB (12%) |
+| CPU | 6.4% |
 | Disk used | 184.5 GB / 322.3 GB (60%) |
-| Uptime | up 32 weeks, 6 days, 18 hours, 55 minutes |
+| Uptime | up 32 weeks, 6 days, 19 hours, 0 minutes |
 
 ## Recent markers
 - `2026-12-04T00:30:26` **queue_empty** — All 13 videos transcribed
@@ -59,14 +59,14 @@
 
 ## Queue log (last 10 lines)
 ```
-2026-12-04 00:30:26,403  INFO      Transcribing 3 segments for NRT_Fascial_Activation_Application_Method.mp4
-2026-12-04 00:30:26,589  INFO      DONE   nrt/NRT_Fascial_Activation_Application_Method.mp4  (0s, 3 segments)
-2026-12-04 00:30:26,590  WARNING   Transcript not found for ingestion: /root/medical-rag/data/transcripts/NRT_Fascial_Activation_Application_Method.json
-2026-12-04 00:30:26,720  INFO      START  nrt/NRT_Sports_Specific_or_Universal_Reset.mp4  (957 MB)
-2026-12-04 00:30:26,720  INFO      Using existing segments for NRT_Sports_Specific_or_Universal_Reset.mp4: 2 parts
-2026-12-04 00:30:26,720  INFO      Transcribing 2 segments for NRT_Sports_Specific_or_Universal_Reset.mp4
-2026-12-04 00:30:26,849  INFO      DONE   nrt/NRT_Sports_Specific_or_Universal_Reset.mp4  (0s, 2 segments)
-2026-12-04 00:30:26,850  WARNING   Transcript not found for ingestion: /root/medical-rag/data/transcripts/NRT_Sports_Specific_or_Universal_Reset.json
-2026-12-04 00:30:26,979  INFO      Queue empty — 13 video(s) processed. Exiting.
-2026-12-04 00:30:27,043  INFO      Transcription queue manager done
+2026-12-04 00:30:57,213  INFO      Queue paused (pause flag set) — waiting 30s
+2026-12-04 00:31:27,213  INFO      Queue paused (pause flag set) — waiting 30s
+2026-12-04 00:31:57,214  INFO      Queue paused (pause flag set) — waiting 30s
+2026-12-04 00:32:27,214  INFO      Queue paused (pause flag set) — waiting 30s
+2026-12-04 00:32:57,214  INFO      Queue paused (pause flag set) — waiting 30s
+2026-12-04 00:33:27,215  INFO      Queue paused (pause flag set) — waiting 30s
+2026-12-04 00:33:57,215  INFO      Queue paused (pause flag set) — waiting 30s
+2026-12-04 00:34:27,216  INFO      Queue paused (pause flag set) — waiting 30s
+2026-12-04 00:34:57,216  INFO      Queue paused (pause flag set) — waiting 30s
+2026-12-04 00:35:27,216  INFO      Queue paused (pause flag set) — waiting 30s
 ```
