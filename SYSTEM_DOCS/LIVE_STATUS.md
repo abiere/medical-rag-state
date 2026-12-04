@@ -1,5 +1,5 @@
 # LIVE STATUS — auto-updated every 5 minutes
-> Last update: **2026-12-04 00:35:47 UTC**
+> Last update: **2026-12-04 00:40:48 UTC**
 
 ## Services
 | Service | Status |
@@ -33,10 +33,10 @@
 ## System
 | Metric | Value |
 |---|---|
-| RAM used | 3.89 GB / 32.86 GB (12%) |
+| RAM used | 3.73 GB / 32.86 GB (11%) |
 | CPU | 6.4% |
 | Disk used | 184.5 GB / 322.3 GB (60%) |
-| Uptime | up 32 weeks, 6 days, 19 hours, 0 minutes |
+| Uptime | up 32 weeks, 6 days, 19 hours, 5 minutes |
 
 ## Recent markers
 - `2026-12-04T00:30:26` **queue_empty** — All 13 videos transcribed
@@ -59,14 +59,14 @@
 
 ## Queue log (last 10 lines)
 ```
-2026-12-04 00:30:57,213  INFO      Queue paused (pause flag set) — waiting 30s
-2026-12-04 00:31:27,213  INFO      Queue paused (pause flag set) — waiting 30s
-2026-12-04 00:31:57,214  INFO      Queue paused (pause flag set) — waiting 30s
-2026-12-04 00:32:27,214  INFO      Queue paused (pause flag set) — waiting 30s
-2026-12-04 00:32:57,214  INFO      Queue paused (pause flag set) — waiting 30s
-2026-12-04 00:33:27,215  INFO      Queue paused (pause flag set) — waiting 30s
-2026-12-04 00:33:57,215  INFO      Queue paused (pause flag set) — waiting 30s
-2026-12-04 00:34:27,216  INFO      Queue paused (pause flag set) — waiting 30s
-2026-12-04 00:34:57,216  INFO      Queue paused (pause flag set) — waiting 30s
-2026-12-04 00:35:27,216  INFO      Queue paused (pause flag set) — waiting 30s
+2026-12-04 00:35:57,217  INFO      Queue paused (pause flag set) — waiting 30s
+2026-12-04 00:36:27,217  INFO      Queue paused (pause flag set) — waiting 30s
+2026-12-04 00:36:57,218  INFO      Queue paused (pause flag set) — waiting 30s
+2026-12-04 00:37:27,218  INFO      Queue paused (pause flag set) — waiting 30s
+2026-12-04 00:37:57,218  INFO      Queue paused (pause flag set) — waiting 30s
+2026-12-04 00:38:27,219  INFO      Queue paused (pause flag set) — waiting 30s
+2026-12-04 00:38:57,219  INFO      Queue paused (pause flag set) — waiting 30s
+2026-12-04 00:39:27,220  INFO      Queue paused (pause flag set) — waiting 30s
+2026-12-04 00:39:57,220  INFO      Queue paused (pause flag set) — waiting 30s
+2026-12-04 00:40:27,220  INFO      Queue paused (pause flag set) — waiting 30s
 ```
