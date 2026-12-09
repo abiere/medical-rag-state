@@ -1,12 +1,12 @@
 # LIVE STATUS — auto-updated every 5 minutes
-> Last update: **2026-12-09 00:40:15 UTC**
+> Last update: **2026-12-09 00:45:18 UTC**
 
 ## Services
 | Service | Status |
 |---|---|
 | medical-rag-web | ✅ active |
-| transcription-queue | ✅ active |
-| book-ingest-queue | ✅ active |
+| transcription-queue | ⚠️ activating |
+| book-ingest-queue | ❌ inactive |
 | ttyd | ✅ active |
 | qdrant | ✅ healthy |
 | ollama | ✅ healthy |
@@ -25,25 +25,25 @@
 ## Video Transcription
 | Metric | Value |
 |---|---|
-| Current job | idle |
-| Queued | 13 |
+| Current job | `2021_Demos_Finding_and_Fixing_the_Glitch__Sports_Specific_Reset__and_Advanced_SC.mp4` |
+| Queued | 12 |
 | Done | 55 / 69 |
 | Vectors in nrt_video_transcripts | 250 |
 
 ## System
 | Metric | Value |
 |---|---|
-| RAM used | 4.3 GB / 32.86 GB (13%) |
-| CPU | 6.4% |
+| RAM used | 3.94 GB / 32.86 GB (12%) |
+| CPU | 5.1% |
 | Disk used | 184.6 GB / 322.3 GB (60%) |
-| Uptime | up 33 weeks, 4 days, 19 hours, 4 minutes |
+| Uptime | up 33 weeks, 4 days, 19 hours, 9 minutes |
 
 ## Recent markers
-- `2026-12-09T00:30:23` **queue_empty** — All 13 videos transcribed
-- `2026-12-09T00:30:23` **transcription_done** — NRT_Sports_Specific_or_Universal_Reset.mp4 complete (55/13)
-- `2026-12-09T00:30:23` **ingest_failed** — NRT_Sports_Specific_or_Universal_Reset.mp4 ingest FAILED
-- `2026-12-09T00:30:23` **transcription_done** — NRT_Fascial_Activation_Application_Method.mp4 complete (55/13)
-- `2026-12-09T00:30:23` **ingest_failed** — NRT_Fascial_Activation_Application_Method.mp4 ingest FAILED
+- `2026-12-09T00:45:18` **transcription_done** — 1.Upper_Body_Techniques.mp4 complete (55/13)
+- `2026-12-09T00:45:18` **ingest_failed** — 1.Upper_Body_Techniques.mp4 ingest FAILED
+- `2026-12-09T00:44:48` **queue_empty** — All 13 videos transcribed
+- `2026-12-09T00:44:48` **transcription_done** — NRT_Sports_Specific_or_Universal_Reset.mp4 complete (55/13)
+- `2026-12-09T00:44:48` **ingest_failed** — NRT_Sports_Specific_or_Universal_Reset.mp4 ingest FAILED
 
 ## Nightly Consistency
 ```
@@ -59,14 +59,14 @@
 
 ## Queue log (last 10 lines)
 ```
-2026-12-09 00:35:23,733  INFO      Queue paused (pause flag set) — waiting 30s
-2026-12-09 00:35:53,734  INFO      Queue paused (pause flag set) — waiting 30s
-2026-12-09 00:36:23,734  INFO      Queue paused (pause flag set) — waiting 30s
-2026-12-09 00:36:53,735  INFO      Queue paused (pause flag set) — waiting 30s
-2026-12-09 00:37:23,735  INFO      Queue paused (pause flag set) — waiting 30s
-2026-12-09 00:37:53,735  INFO      Queue paused (pause flag set) — waiting 30s
-2026-12-09 00:38:23,736  INFO      Queue paused (pause flag set) — waiting 30s
-2026-12-09 00:38:53,736  INFO      Queue paused (pause flag set) — waiting 30s
-2026-12-09 00:39:23,737  INFO      Queue paused (pause flag set) — waiting 30s
-2026-12-09 00:39:53,737  INFO      Queue paused (pause flag set) — waiting 30s
+2026-12-09 00:45:20,730  INFO      START  nrt/How_to_Reset_23_More_Muscles.mp4  (412 MB)
+2026-12-09 00:45:20,731  INFO      Using existing segments for How_to_Reset_23_More_Muscles.mp4: 2 parts
+2026-12-09 00:45:20,731  INFO      Transcribing 2 segments for How_to_Reset_23_More_Muscles.mp4
+2026-12-09 00:45:20,847  INFO      DONE   nrt/How_to_Reset_23_More_Muscles.mp4  (0s, 2 segments)
+2026-12-09 00:45:20,848  WARNING   Transcript not found for ingestion: /root/medical-rag/data/transcripts/How_to_Reset_23_More_Muscles.json
+2026-12-09 00:45:20,977  INFO      START  nrt/Miraculous_Sequence_-_Part_1.mp4  (689 MB)
+2026-12-09 00:45:20,978  INFO      Using existing segments for Miraculous_Sequence_-_Part_1.mp4: 2 parts
+2026-12-09 00:45:20,978  INFO      Transcribing 2 segments for Miraculous_Sequence_-_Part_1.mp4
+2026-12-09 00:45:21,113  INFO      DONE   nrt/Miraculous_Sequence_-_Part_1.mp4  (0s, 2 segments)
+2026-12-09 00:45:21,114  WARNING   Transcript not found for ingestion: /root/medical-rag/data/transcripts/Miraculous_Sequence_-_Part_1.json
 ```
