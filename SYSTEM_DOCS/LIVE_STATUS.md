@@ -1,11 +1,11 @@
 # LIVE STATUS — auto-updated every 5 minutes
-> Last update: **2026-12-10 17:14:30 UTC**
+> Last update: **2026-12-10 17:19:33 UTC**
 
 ## Services
 | Service | Status |
 |---|---|
 | medical-rag-web | ✅ active |
-| transcription-queue | ⚠️ activating |
+| transcription-queue | ✅ active |
 | book-ingest-queue | ❌ inactive |
 | ttyd | ✅ active |
 | qdrant | ✅ healthy |
@@ -26,24 +26,24 @@
 | Metric | Value |
 |---|---|
 | Current job | idle |
-| Queued | 0 |
+| Queued | 11 |
 | Done | 55 / 69 |
 | Vectors in nrt_video_transcripts | 250 |
 
 ## System
 | Metric | Value |
 |---|---|
-| RAM used | 6.01 GB / 32.86 GB (18%) |
-| CPU | 54.5% |
+| RAM used | 5.99 GB / 32.86 GB (18%) |
+| CPU | 57.6% |
 | Disk used | 184.8 GB / 322.3 GB (60%) |
-| Uptime | up 33 weeks, 6 days, 11 hours, 39 minutes |
+| Uptime | up 33 weeks, 6 days, 11 hours, 44 minutes |
 
 ## Recent markers
-- `2026-12-10T17:14:28` **queue_empty** — All 13 videos transcribed
-- `2026-12-10T17:14:28` **transcription_done** — NRT_Sports_Specific_or_Universal_Reset.mp4 complete (55/13)
-- `2026-12-10T17:14:28` **ingest_failed** — NRT_Sports_Specific_or_Universal_Reset.mp4 ingest FAILED
-- `2026-12-10T17:14:28` **transcription_done** — NRT_Fascial_Activation_Application_Method.mp4 complete (55/13)
-- `2026-12-10T17:14:28` **ingest_failed** — NRT_Fascial_Activation_Application_Method.mp4 ingest FAILED
+- `2026-12-10T17:19:33` **ingest_failed** — 2021_Demos_Finding_and_Fixing_the_Glitch__Sports_Specific_Reset__and_Advanced_SC.mp4 ingest FAILED
+- `2026-12-10T17:19:33` **transcription_done** — 1.Upper_Body_Techniques.mp4 complete (55/13)
+- `2026-12-10T17:19:33` **ingest_failed** — 1.Upper_Body_Techniques.mp4 ingest FAILED
+- `2026-12-10T17:19:03` **queue_empty** — All 13 videos transcribed
+- `2026-12-10T17:19:02` **transcription_done** — NRT_Sports_Specific_or_Universal_Reset.mp4 complete (55/13)
 
 ## Nightly Consistency
 ```
@@ -59,14 +59,14 @@
 
 ## Queue log (last 10 lines)
 ```
-2026-12-10 17:14:28,152  INFO      Transcribing 3 segments for NRT_Fascial_Activation_Application_Method.mp4
-2026-12-10 17:14:28,364  INFO      DONE   nrt/NRT_Fascial_Activation_Application_Method.mp4  (0s, 3 segments)
-2026-12-10 17:14:28,365  WARNING   Transcript not found for ingestion: /root/medical-rag/data/transcripts/NRT_Fascial_Activation_Application_Method.json
-2026-12-10 17:14:28,495  INFO      START  nrt/NRT_Sports_Specific_or_Universal_Reset.mp4  (957 MB)
-2026-12-10 17:14:28,496  INFO      Using existing segments for NRT_Sports_Specific_or_Universal_Reset.mp4: 2 parts
-2026-12-10 17:14:28,496  INFO      Transcribing 2 segments for NRT_Sports_Specific_or_Universal_Reset.mp4
-2026-12-10 17:14:28,626  INFO      DONE   nrt/NRT_Sports_Specific_or_Universal_Reset.mp4  (0s, 2 segments)
-2026-12-10 17:14:28,627  WARNING   Transcript not found for ingestion: /root/medical-rag/data/transcripts/NRT_Sports_Specific_or_Universal_Reset.json
-2026-12-10 17:14:28,757  INFO      Queue empty — 13 video(s) processed. Exiting.
-2026-12-10 17:14:28,821  INFO      Transcription queue manager done
+2026-12-10 17:19:35,736  INFO      DONE   nrt/How_to_Reset_23_More_Muscles.mp4  (0s, 2 segments)
+2026-12-10 17:19:35,737  WARNING   Transcript not found for ingestion: /root/medical-rag/data/transcripts/How_to_Reset_23_More_Muscles.json
+2026-12-10 17:19:35,866  INFO      START  nrt/Miraculous_Sequence_-_Part_1.mp4  (689 MB)
+2026-12-10 17:19:35,867  INFO      Using existing segments for Miraculous_Sequence_-_Part_1.mp4: 2 parts
+2026-12-10 17:19:35,867  INFO      Transcribing 2 segments for Miraculous_Sequence_-_Part_1.mp4
+2026-12-10 17:19:36,039  INFO      DONE   nrt/Miraculous_Sequence_-_Part_1.mp4  (0s, 2 segments)
+2026-12-10 17:19:36,040  WARNING   Transcript not found for ingestion: /root/medical-rag/data/transcripts/Miraculous_Sequence_-_Part_1.json
+2026-12-10 17:19:36,170  INFO      START  nrt/Miraculous_Sequence_-_Part_2.mp4  (664 MB)
+2026-12-10 17:19:36,171  INFO      Using existing segments for Miraculous_Sequence_-_Part_2.mp4: 2 parts
+2026-12-10 17:19:36,171  INFO      Transcribing 2 segments for Miraculous_Sequence_-_Part_2.mp4
 ```
