@@ -1,12 +1,12 @@
 # LIVE STATUS — auto-updated every 5 minutes
-> Last update: **2026-12-10 00:38:19 UTC**
+> Last update: **2026-12-10 00:43:22 UTC**
 
 ## Services
 | Service | Status |
 |---|---|
 | medical-rag-web | ✅ active |
 | transcription-queue | ✅ active |
-| book-ingest-queue | ✅ active |
+| book-ingest-queue | ❌ inactive |
 | ttyd | ✅ active |
 | qdrant | ✅ healthy |
 | ollama | ✅ healthy |
@@ -26,24 +26,24 @@
 | Metric | Value |
 |---|---|
 | Current job | idle |
-| Queued | 12 |
+| Queued | 10 |
 | Done | 55 / 69 |
 | Vectors in nrt_video_transcripts | 250 |
 
 ## System
 | Metric | Value |
 |---|---|
-| RAM used | 6.62 GB / 32.86 GB (20%) |
-| CPU | 50.4% |
+| RAM used | 6.05 GB / 32.86 GB (18%) |
+| CPU | 55.7% |
 | Disk used | 184.8 GB / 322.3 GB (60%) |
-| Uptime | up 33 weeks, 5 days, 19 hours, 2 minutes |
+| Uptime | up 33 weeks, 5 days, 19 hours, 8 minutes |
 
 ## Recent markers
+- `2026-12-10T00:43:22` **ingest_failed** — Everything_Reset_Sequence_-_Part_1.mp4 ingest FAILED
+- `2026-12-10T00:43:22` **transcription_done** — 2021_Demos_Finding_and_Fixing_the_Glitch__Sports_Specific_Reset__and_Advanced_SC.mp4 complete (55/13)
+- `2026-12-10T00:43:22` **ingest_failed** — 2021_Demos_Finding_and_Fixing_the_Glitch__Sports_Specific_Reset__and_Advanced_SC.mp4 ingest FAILED
 - `2026-12-10T00:31:52` **transcription_done** — 1.Upper_Body_Techniques.mp4 complete (55/13)
 - `2026-12-10T00:31:52` **ingest_failed** — 1.Upper_Body_Techniques.mp4 ingest FAILED
-- `2026-12-10T00:31:21` **queue_empty** — All 13 videos transcribed
-- `2026-12-10T00:31:21` **transcription_done** — NRT_Sports_Specific_or_Universal_Reset.mp4 complete (55/13)
-- `2026-12-10T00:31:21` **ingest_failed** — NRT_Sports_Specific_or_Universal_Reset.mp4 ingest FAILED
 
 ## Nightly Consistency
 ```
@@ -59,14 +59,14 @@
 
 ## Queue log (last 10 lines)
 ```
-2026-12-10 00:33:52,402  INFO      Queue paused (pause flag set) — waiting 30s
-2026-12-10 00:34:22,403  INFO      Queue paused (pause flag set) — waiting 30s
-2026-12-10 00:34:52,403  INFO      Queue paused (pause flag set) — waiting 30s
-2026-12-10 00:35:22,406  INFO      Queue paused (pause flag set) — waiting 30s
-2026-12-10 00:35:52,407  INFO      Queue paused (pause flag set) — waiting 30s
-2026-12-10 00:36:22,407  INFO      Queue paused (pause flag set) — waiting 30s
-2026-12-10 00:36:52,407  INFO      Queue paused (pause flag set) — waiting 30s
-2026-12-10 00:37:22,408  INFO      Queue paused (pause flag set) — waiting 30s
-2026-12-10 00:37:52,408  INFO      Queue paused (pause flag set) — waiting 30s
-2026-12-10 00:38:22,409  INFO      Queue paused (pause flag set) — waiting 30s
+2026-12-10 00:43:25,032  INFO      START  nrt/NRT_Brain_Reset_plus_NRT_Correction_for_Congested_or_Blocked_Meridian_Flows.mp4  (990 MB)
+2026-12-10 00:43:25,033  INFO      Using existing segments for NRT_Brain_Reset_plus_NRT_Correction_for_Congested_or_Blocked_Meridian_Flows.mp4: 2 parts
+2026-12-10 00:43:25,033  INFO      Transcribing 2 segments for NRT_Brain_Reset_plus_NRT_Correction_for_Congested_or_Blocked_Meridian_Flows.mp4
+2026-12-10 00:43:25,177  INFO      DONE   nrt/NRT_Brain_Reset_plus_NRT_Correction_for_Congested_or_Blocked_Meridian_Flows.mp4  (0s, 2 segments)
+2026-12-10 00:43:25,178  WARNING   Transcript not found for ingestion: /root/medical-rag/data/transcripts/NRT_Brain_Reset_plus_NRT_Correction_for_Congested_or_Blocked_Meridian_Flows.json
+2026-12-10 00:43:25,310  INFO      START  nrt/NRT_Fascial_Activation_Application_Method.mp4  (1871 MB)
+2026-12-10 00:43:25,310  INFO      Using existing segments for NRT_Fascial_Activation_Application_Method.mp4: 3 parts
+2026-12-10 00:43:25,311  INFO      Transcribing 3 segments for NRT_Fascial_Activation_Application_Method.mp4
+2026-12-10 00:43:25,508  INFO      DONE   nrt/NRT_Fascial_Activation_Application_Method.mp4  (0s, 3 segments)
+2026-12-10 00:43:25,509  WARNING   Transcript not found for ingestion: /root/medical-rag/data/transcripts/NRT_Fascial_Activation_Application_Method.json
 ```
