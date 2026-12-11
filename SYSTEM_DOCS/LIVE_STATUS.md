@@ -1,11 +1,11 @@
 # LIVE STATUS — auto-updated every 5 minutes
-> Last update: **2026-12-11 12:06:19 UTC**
+> Last update: **2026-12-11 12:11:23 UTC**
 
 ## Services
 | Service | Status |
 |---|---|
 | medical-rag-web | ✅ active |
-| transcription-queue | ✅ active |
+| transcription-queue | ⚠️ activating |
 | book-ingest-queue | ❌ inactive |
 | ttyd | ✅ active |
 | qdrant | ✅ healthy |
@@ -26,24 +26,24 @@
 | Metric | Value |
 |---|---|
 | Current job | idle |
-| Queued | 11 |
+| Queued | 0 |
 | Done | 55 / 69 |
 | Vectors in nrt_video_transcripts | 250 |
 
 ## System
 | Metric | Value |
 |---|---|
-| RAM used | 6.06 GB / 32.86 GB (18%) |
-| CPU | 56.5% |
+| RAM used | 6.05 GB / 32.86 GB (18%) |
+| CPU | 53.9% |
 | Disk used | 184.9 GB / 322.3 GB (60%) |
-| Uptime | up 34 weeks, 6 hours, 30 minutes |
+| Uptime | up 34 weeks, 6 hours, 36 minutes |
 
 ## Recent markers
-- `2026-12-11T12:06:20` **ingest_failed** — 2021_Demos_Finding_and_Fixing_the_Glitch__Sports_Specific_Reset__and_Advanced_SC.mp4 ingest FAILED
-- `2026-12-11T12:06:20` **transcription_done** — 1.Upper_Body_Techniques.mp4 complete (55/13)
-- `2026-12-11T12:06:20` **ingest_failed** — 1.Upper_Body_Techniques.mp4 ingest FAILED
-- `2026-12-11T12:05:49` **queue_empty** — All 13 videos transcribed
-- `2026-12-11T12:05:49` **transcription_done** — NRT_Sports_Specific_or_Universal_Reset.mp4 complete (55/13)
+- `2026-12-11T12:10:57` **queue_empty** — All 13 videos transcribed
+- `2026-12-11T12:10:57` **transcription_done** — NRT_Sports_Specific_or_Universal_Reset.mp4 complete (55/13)
+- `2026-12-11T12:10:57` **ingest_failed** — NRT_Sports_Specific_or_Universal_Reset.mp4 ingest FAILED
+- `2026-12-11T12:10:57` **transcription_done** — NRT_Fascial_Activation_Application_Method.mp4 complete (55/13)
+- `2026-12-11T12:10:57` **ingest_failed** — NRT_Fascial_Activation_Application_Method.mp4 ingest FAILED
 
 ## Nightly Consistency
 ```
@@ -59,14 +59,14 @@
 
 ## Queue log (last 10 lines)
 ```
-2026-12-11 12:06:22,399  INFO      START  nrt/Miraculous_Sequence_-_Part_1.mp4  (689 MB)
-2026-12-11 12:06:22,400  INFO      Using existing segments for Miraculous_Sequence_-_Part_1.mp4: 2 parts
-2026-12-11 12:06:22,400  INFO      Transcribing 2 segments for Miraculous_Sequence_-_Part_1.mp4
-2026-12-11 12:06:22,536  INFO      DONE   nrt/Miraculous_Sequence_-_Part_1.mp4  (0s, 2 segments)
-2026-12-11 12:06:22,536  WARNING   Transcript not found for ingestion: /root/medical-rag/data/transcripts/Miraculous_Sequence_-_Part_1.json
-2026-12-11 12:06:22,666  INFO      START  nrt/Miraculous_Sequence_-_Part_2.mp4  (664 MB)
-2026-12-11 12:06:22,667  INFO      Using existing segments for Miraculous_Sequence_-_Part_2.mp4: 2 parts
-2026-12-11 12:06:22,667  INFO      Transcribing 2 segments for Miraculous_Sequence_-_Part_2.mp4
-2026-12-11 12:06:22,801  INFO      DONE   nrt/Miraculous_Sequence_-_Part_2.mp4  (0s, 2 segments)
-2026-12-11 12:06:22,802  WARNING   Transcript not found for ingestion: /root/medical-rag/data/transcripts/Miraculous_Sequence_-_Part_2.json
+2026-12-11 12:10:57,201  INFO      Transcribing 3 segments for NRT_Fascial_Activation_Application_Method.mp4
+2026-12-11 12:10:57,428  INFO      DONE   nrt/NRT_Fascial_Activation_Application_Method.mp4  (0s, 3 segments)
+2026-12-11 12:10:57,429  WARNING   Transcript not found for ingestion: /root/medical-rag/data/transcripts/NRT_Fascial_Activation_Application_Method.json
+2026-12-11 12:10:57,558  INFO      START  nrt/NRT_Sports_Specific_or_Universal_Reset.mp4  (957 MB)
+2026-12-11 12:10:57,559  INFO      Using existing segments for NRT_Sports_Specific_or_Universal_Reset.mp4: 2 parts
+2026-12-11 12:10:57,559  INFO      Transcribing 2 segments for NRT_Sports_Specific_or_Universal_Reset.mp4
+2026-12-11 12:10:57,681  INFO      DONE   nrt/NRT_Sports_Specific_or_Universal_Reset.mp4  (0s, 2 segments)
+2026-12-11 12:10:57,682  WARNING   Transcript not found for ingestion: /root/medical-rag/data/transcripts/NRT_Sports_Specific_or_Universal_Reset.json
+2026-12-11 12:10:57,812  INFO      Queue empty — 13 video(s) processed. Exiting.
+2026-12-11 12:10:57,876  INFO      Transcription queue manager done
 ```
