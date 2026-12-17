@@ -1,5 +1,5 @@
 # LIVE STATUS — auto-updated every 5 minutes
-> Last update: **2026-12-17 22:24:29 UTC**
+> Last update: **2026-12-17 22:29:33 UTC**
 
 ## Services
 | Service | Status |
@@ -26,24 +26,24 @@
 | Metric | Value |
 |---|---|
 | Current job | idle |
-| Queued | 12 |
+| Queued | 0 |
 | Done | 55 / 69 |
 | Vectors in nrt_video_transcripts | 250 |
 
 ## System
 | Metric | Value |
 |---|---|
-| RAM used | 6.09 GB / 32.86 GB (18%) |
-| CPU | 59.7% |
+| RAM used | 6.1 GB / 32.86 GB (19%) |
+| CPU | 50.2% |
 | Disk used | 185.0 GB / 322.3 GB (60%) |
-| Uptime | up 34 weeks, 6 days, 16 hours, 49 minutes |
+| Uptime | up 34 weeks, 6 days, 16 hours, 54 minutes |
 
 ## Recent markers
-- `2026-12-17T22:24:29` **ingest_failed** — 1.Upper_Body_Techniques.mp4 ingest FAILED
-- `2026-12-17T22:23:59` **queue_empty** — All 13 videos transcribed
-- `2026-12-17T22:23:59` **transcription_done** — NRT_Sports_Specific_or_Universal_Reset.mp4 complete (55/13)
-- `2026-12-17T22:23:59` **ingest_failed** — NRT_Sports_Specific_or_Universal_Reset.mp4 ingest FAILED
-- `2026-12-17T22:23:58` **transcription_done** — NRT_Fascial_Activation_Application_Method.mp4 complete (55/13)
+- `2026-12-17T22:29:05` **queue_empty** — All 13 videos transcribed
+- `2026-12-17T22:29:05` **transcription_done** — NRT_Sports_Specific_or_Universal_Reset.mp4 complete (55/13)
+- `2026-12-17T22:29:05` **ingest_failed** — NRT_Sports_Specific_or_Universal_Reset.mp4 ingest FAILED
+- `2026-12-17T22:29:05` **transcription_done** — NRT_Fascial_Activation_Application_Method.mp4 complete (55/13)
+- `2026-12-17T22:29:05` **ingest_failed** — NRT_Fascial_Activation_Application_Method.mp4 ingest FAILED
 
 ## Nightly Consistency
 ```
@@ -59,14 +59,14 @@
 
 ## Queue log (last 10 lines)
 ```
-2026-12-17 22:24:31,724  INFO      START  nrt/How_to_Reset_23_More_Muscles.mp4  (412 MB)
-2026-12-17 22:24:31,724  INFO      Using existing segments for How_to_Reset_23_More_Muscles.mp4: 2 parts
-2026-12-17 22:24:31,724  INFO      Transcribing 2 segments for How_to_Reset_23_More_Muscles.mp4
-2026-12-17 22:24:31,855  INFO      DONE   nrt/How_to_Reset_23_More_Muscles.mp4  (0s, 2 segments)
-2026-12-17 22:24:31,855  WARNING   Transcript not found for ingestion: /root/medical-rag/data/transcripts/How_to_Reset_23_More_Muscles.json
-2026-12-17 22:24:31,986  INFO      START  nrt/Miraculous_Sequence_-_Part_1.mp4  (689 MB)
-2026-12-17 22:24:31,986  INFO      Using existing segments for Miraculous_Sequence_-_Part_1.mp4: 2 parts
-2026-12-17 22:24:31,986  INFO      Transcribing 2 segments for Miraculous_Sequence_-_Part_1.mp4
-2026-12-17 22:24:32,118  INFO      DONE   nrt/Miraculous_Sequence_-_Part_1.mp4  (0s, 2 segments)
-2026-12-17 22:24:32,119  WARNING   Transcript not found for ingestion: /root/medical-rag/data/transcripts/Miraculous_Sequence_-_Part_1.json
+2026-12-17 22:29:05,720  INFO      DONE   nrt/NRT_Sports_Specific_or_Universal_Reset.mp4  (0s, 2 segments)
+2026-12-17 22:29:05,720  WARNING   Transcript not found for ingestion: /root/medical-rag/data/transcripts/NRT_Sports_Specific_or_Universal_Reset.json
+2026-12-17 22:29:05,849  INFO      Queue empty — 13 video(s) processed. Exiting.
+2026-12-17 22:29:05,914  INFO      Transcription queue manager done
+2026-12-17 22:29:36,222  INFO      ────────────────────────────────────────────────────────────
+2026-12-17 22:29:36,222  INFO      Transcription queue manager started
+2026-12-17 22:29:36,224  INFO      Startup scan: 13 untranscribed video(s) found, 13 new entry/entries added to queue
+2026-12-17 22:29:36,224  INFO      START  nrt/1.Upper_Body_Techniques.mp4  (525 MB)
+2026-12-17 22:29:36,224  INFO      Using existing segments for 1.Upper_Body_Techniques.mp4: 4 parts
+2026-12-17 22:29:36,225  INFO      Transcribing 4 segments for 1.Upper_Body_Techniques.mp4
 ```
