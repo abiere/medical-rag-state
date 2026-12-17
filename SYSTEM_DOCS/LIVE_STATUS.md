@@ -1,5 +1,5 @@
 # LIVE STATUS — auto-updated every 5 minutes
-> Last update: **2026-12-17 00:31:56 UTC**
+> Last update: **2026-12-17 00:36:56 UTC**
 
 ## Services
 | Service | Status |
@@ -33,10 +33,10 @@
 ## System
 | Metric | Value |
 |---|---|
-| RAM used | 6.42 GB / 32.86 GB (20%) |
-| CPU | 56.4% |
+| RAM used | 6.64 GB / 32.86 GB (20%) |
+| CPU | 50.7% |
 | Disk used | 184.9 GB / 322.3 GB (60%) |
-| Uptime | up 34 weeks, 5 days, 18 hours, 56 minutes |
+| Uptime | up 34 weeks, 5 days, 19 hours, 1 minute |
 
 ## Recent markers
 - `2026-12-17T00:30:39` **queue_empty** — All 13 videos transcribed
@@ -59,14 +59,14 @@
 
 ## Queue log (last 10 lines)
 ```
-2026-12-17 00:30:39,012  INFO      Transcribing 2 segments for NRT_Sports_Specific_or_Universal_Reset.mp4
-2026-12-17 00:30:39,136  INFO      DONE   nrt/NRT_Sports_Specific_or_Universal_Reset.mp4  (0s, 2 segments)
-2026-12-17 00:30:39,136  WARNING   Transcript not found for ingestion: /root/medical-rag/data/transcripts/NRT_Sports_Specific_or_Universal_Reset.json
-2026-12-17 00:30:39,266  INFO      Queue empty — 13 video(s) processed. Exiting.
-2026-12-17 00:30:39,330  INFO      Transcription queue manager done
-2026-12-17 00:31:09,479  INFO      ────────────────────────────────────────────────────────────
-2026-12-17 00:31:09,479  INFO      Transcription queue manager started
-2026-12-17 00:31:09,480  INFO      Startup scan: 13 untranscribed video(s) found, 13 new entry/entries added to queue
-2026-12-17 00:31:09,480  INFO      Queue paused (pause flag set) — waiting 30s
-2026-12-17 00:31:39,481  INFO      Queue paused (pause flag set) — waiting 30s
+2026-12-17 00:32:09,481  INFO      Queue paused (pause flag set) — waiting 30s
+2026-12-17 00:32:39,482  INFO      Queue paused (pause flag set) — waiting 30s
+2026-12-17 00:33:09,482  INFO      Queue paused (pause flag set) — waiting 30s
+2026-12-17 00:33:39,482  INFO      Queue paused (pause flag set) — waiting 30s
+2026-12-17 00:34:09,483  INFO      Queue paused (pause flag set) — waiting 30s
+2026-12-17 00:34:39,483  INFO      Queue paused (pause flag set) — waiting 30s
+2026-12-17 00:35:09,483  INFO      Queue paused (pause flag set) — waiting 30s
+2026-12-17 00:35:39,484  INFO      Queue paused (pause flag set) — waiting 30s
+2026-12-17 00:36:09,484  INFO      Queue paused (pause flag set) — waiting 30s
+2026-12-17 00:36:39,485  INFO      Queue paused (pause flag set) — waiting 30s
 ```
