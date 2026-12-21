@@ -1,5 +1,5 @@
 # LIVE STATUS — auto-updated every 5 minutes
-> Last update: **2026-12-21 19:56:35 UTC**
+> Last update: **2026-12-21 20:03:24 UTC**
 
 ## Services
 | Service | Status |
@@ -33,10 +33,10 @@
 ## System
 | Metric | Value |
 |---|---|
-| RAM used | 14.69 GB / 32.86 GB (45%) |
+| RAM used | 14.65 GB / 32.86 GB (45%) |
 | CPU | 50.1% |
 | Disk used | 184.9 GB / 322.3 GB (60%) |
-| Uptime | up 35 weeks, 3 days, 14 hours, 21 minutes |
+| Uptime | up 35 weeks, 3 days, 14 hours, 28 minutes |
 
 ## Recent markers
 _geen markers_
@@ -55,14 +55,14 @@ _geen markers_
 
 ## Queue log (last 10 lines)
 ```
-2026-12-21 19:56:09,649  INFO      DONE   nrt/NRT_Sports_Specific_or_Universal_Reset.mp4  (0s, 2 segments)
-2026-12-21 19:56:09,650  WARNING   Transcript not found for ingestion: /root/medical-rag/data/transcripts/NRT_Sports_Specific_or_Universal_Reset.json
-2026-12-21 19:56:09,980  INFO      Queue empty — 13 video(s) processed. Exiting.
-2026-12-21 19:56:10,145  INFO      Transcription queue manager done
-2026-12-21 19:56:40,488  INFO      ────────────────────────────────────────────────────────────
-2026-12-21 19:56:40,488  INFO      Transcription queue manager started
-2026-12-21 19:56:40,490  INFO      Startup scan: 13 untranscribed video(s) found, 13 new entry/entries added to queue
-2026-12-21 19:56:40,491  INFO      START  nrt/1.Upper_Body_Techniques.mp4  (525 MB)
-2026-12-21 19:56:40,491  INFO      Using existing segments for 1.Upper_Body_Techniques.mp4: 4 parts
-2026-12-21 19:56:40,491  INFO      Transcribing 4 segments for 1.Upper_Body_Techniques.mp4
+2026-12-21 20:03:06,882  INFO      Transcribing 3 segments for NRT_Fascial_Activation_Application_Method.mp4
+2026-12-21 20:03:07,077  INFO      DONE   nrt/NRT_Fascial_Activation_Application_Method.mp4  (0s, 3 segments)
+2026-12-21 20:03:07,078  WARNING   Transcript not found for ingestion: /root/medical-rag/data/transcripts/NRT_Fascial_Activation_Application_Method.json
+2026-12-21 20:03:07,408  INFO      START  nrt/NRT_Sports_Specific_or_Universal_Reset.mp4  (957 MB)
+2026-12-21 20:03:07,409  INFO      Using existing segments for NRT_Sports_Specific_or_Universal_Reset.mp4: 2 parts
+2026-12-21 20:03:07,409  INFO      Transcribing 2 segments for NRT_Sports_Specific_or_Universal_Reset.mp4
+2026-12-21 20:03:07,551  INFO      DONE   nrt/NRT_Sports_Specific_or_Universal_Reset.mp4  (0s, 2 segments)
+2026-12-21 20:03:07,552  WARNING   Transcript not found for ingestion: /root/medical-rag/data/transcripts/NRT_Sports_Specific_or_Universal_Reset.json
+2026-12-21 20:03:07,882  INFO      Queue empty — 13 video(s) processed. Exiting.
+2026-12-21 20:03:08,046  INFO      Transcription queue manager done
 ```
