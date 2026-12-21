@@ -1,5 +1,5 @@
 # LIVE STATUS — auto-updated every 5 minutes
-> Last update: **2026-12-21 09:48:24 UTC**
+> Last update: **2026-12-21 09:57:50 UTC**
 
 ## Services
 | Service | Status |
@@ -33,10 +33,10 @@
 ## System
 | Metric | Value |
 |---|---|
-| RAM used | 13.73 GB / 32.86 GB (42%) |
-| CPU | 50.2% |
-| Disk used | 185.0 GB / 322.3 GB (60%) |
-| Uptime | up 35 weeks, 3 days, 4 hours, 13 minutes |
+| RAM used | 9.89 GB / 32.86 GB (30%) |
+| CPU | 50.3% |
+| Disk used | 184.7 GB / 322.3 GB (60%) |
+| Uptime | up 35 weeks, 3 days, 4 hours, 22 minutes |
 
 ## Recent markers
 _geen markers_
@@ -55,14 +55,14 @@ _geen markers_
 
 ## Queue log (last 10 lines)
 ```
-2026-12-21 09:48:16,389  INFO      Transcribing 3 segments for NRT_Fascial_Activation_Application_Method.mp4
-2026-12-21 09:48:16,616  INFO      DONE   nrt/NRT_Fascial_Activation_Application_Method.mp4  (0s, 3 segments)
-2026-12-21 09:48:16,617  WARNING   Transcript not found for ingestion: /root/medical-rag/data/transcripts/NRT_Fascial_Activation_Application_Method.json
-2026-12-21 09:48:16,947  INFO      START  nrt/NRT_Sports_Specific_or_Universal_Reset.mp4  (957 MB)
-2026-12-21 09:48:16,948  INFO      Using existing segments for NRT_Sports_Specific_or_Universal_Reset.mp4: 2 parts
-2026-12-21 09:48:16,948  INFO      Transcribing 2 segments for NRT_Sports_Specific_or_Universal_Reset.mp4
-2026-12-21 09:48:17,084  INFO      DONE   nrt/NRT_Sports_Specific_or_Universal_Reset.mp4  (0s, 2 segments)
-2026-12-21 09:48:17,086  WARNING   Transcript not found for ingestion: /root/medical-rag/data/transcripts/NRT_Sports_Specific_or_Universal_Reset.json
-2026-12-21 09:48:17,415  INFO      Queue empty — 13 video(s) processed. Exiting.
-2026-12-21 09:48:17,580  INFO      Transcription queue manager done
+2026-12-21 09:57:47,372  INFO      Transcribing 3 segments for NRT_Fascial_Activation_Application_Method.mp4
+2026-12-21 09:57:47,552  INFO      DONE   nrt/NRT_Fascial_Activation_Application_Method.mp4  (0s, 3 segments)
+2026-12-21 09:57:47,553  WARNING   Transcript not found for ingestion: /root/medical-rag/data/transcripts/NRT_Fascial_Activation_Application_Method.json
+2026-12-21 09:57:47,883  INFO      START  nrt/NRT_Sports_Specific_or_Universal_Reset.mp4  (957 MB)
+2026-12-21 09:57:47,884  INFO      Using existing segments for NRT_Sports_Specific_or_Universal_Reset.mp4: 2 parts
+2026-12-21 09:57:47,884  INFO      Transcribing 2 segments for NRT_Sports_Specific_or_Universal_Reset.mp4
+2026-12-21 09:57:48,033  INFO      DONE   nrt/NRT_Sports_Specific_or_Universal_Reset.mp4  (0s, 2 segments)
+2026-12-21 09:57:48,034  WARNING   Transcript not found for ingestion: /root/medical-rag/data/transcripts/NRT_Sports_Specific_or_Universal_Reset.json
+2026-12-21 09:57:48,364  INFO      Queue empty — 13 video(s) processed. Exiting.
+2026-12-21 09:57:48,528  INFO      Transcription queue manager done
 ```
