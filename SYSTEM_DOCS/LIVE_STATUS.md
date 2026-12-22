@@ -1,5 +1,5 @@
 # LIVE STATUS — auto-updated every 5 minutes
-> Last update: **2026-12-22 00:34:33 UTC**
+> Last update: **2026-12-22 00:40:07 UTC**
 
 ## Services
 | Service | Status |
@@ -33,10 +33,10 @@
 ## System
 | Metric | Value |
 |---|---|
-| RAM used | 15.06 GB / 32.86 GB (46%) |
-| CPU | 56.4% |
+| RAM used | 17.72 GB / 32.86 GB (54%) |
+| CPU | 50.5% |
 | Disk used | 184.8 GB / 322.3 GB (60%) |
-| Uptime | up 35 weeks, 3 days, 18 hours, 59 minutes |
+| Uptime | up 35 weeks, 3 days, 19 hours, 4 minutes |
 
 ## Recent markers
 _geen markers_
@@ -55,14 +55,14 @@ _geen markers_
 
 ## Queue log (last 10 lines)
 ```
-2026-12-22 00:31:04,015  INFO      DONE   nrt/1.Upper_Body_Techniques.mp4  (0s, 4 segments)
-2026-12-22 00:31:04,016  WARNING   Transcript not found for ingestion: /root/medical-rag/data/transcripts/1.Upper_Body_Techniques.json
-2026-12-22 00:31:04,346  INFO      Queue paused (pause flag set) — waiting 30s
-2026-12-22 00:31:34,346  INFO      Queue paused (pause flag set) — waiting 30s
-2026-12-22 00:32:04,347  INFO      Queue paused (pause flag set) — waiting 30s
-2026-12-22 00:32:34,347  INFO      Queue paused (pause flag set) — waiting 30s
-2026-12-22 00:33:04,347  INFO      Queue paused (pause flag set) — waiting 30s
-2026-12-22 00:33:34,348  INFO      Queue paused (pause flag set) — waiting 30s
-2026-12-22 00:34:04,352  INFO      Queue paused (pause flag set) — waiting 30s
-2026-12-22 00:34:34,352  INFO      Queue paused (pause flag set) — waiting 30s
+2026-12-22 00:35:34,354  INFO      Queue paused (pause flag set) — waiting 30s
+2026-12-22 00:36:04,354  INFO      Queue paused (pause flag set) — waiting 30s
+2026-12-22 00:36:34,355  INFO      Queue paused (pause flag set) — waiting 30s
+2026-12-22 00:37:04,355  INFO      Queue paused (pause flag set) — waiting 30s
+2026-12-22 00:37:34,356  INFO      Queue paused (pause flag set) — waiting 30s
+2026-12-22 00:38:04,357  INFO      Queue paused (pause flag set) — waiting 30s
+2026-12-22 00:38:34,358  INFO      Queue paused (pause flag set) — waiting 30s
+2026-12-22 00:39:06,577  INFO      Queue paused (pause flag set) — waiting 30s
+2026-12-22 00:39:36,591  INFO      Queue paused (pause flag set) — waiting 30s
+2026-12-22 00:40:06,592  INFO      Queue paused (pause flag set) — waiting 30s
 ```
