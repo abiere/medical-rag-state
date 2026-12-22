@@ -1,18 +1,18 @@
 # WATCHDOG_LOG — Book Ingest Watchdog
-> Auto-updated by watchdog.py — last written: **2026-12-22 03:56:31 UTC**
+> Auto-updated by watchdog.py — last written: **2026-12-22 04:05:32 UTC**
 
 | Timestamp | Event | Detail |
 |---|---|---|
-| 2026-12-22 03:56:31 UTC | RESTART_OK | book-ingest-queue |
-| 2026-12-22 03:56:31 UTC | RESTART_BOOK_INGEST | service not active — restarting |
-| 2026-12-22 03:55:28 UTC | RESTART_OK | book-ingest-queue |
-| 2026-12-22 03:55:28 UTC | RESTART_BOOK_INGEST | service not active — restarting |
-| 2026-12-22 03:54:28 UTC | RESTART_OK | book-ingest-queue |
-| 2026-12-22 03:54:28 UTC | RESTART_BOOK_INGEST | service not active — restarting |
-| 2026-12-22 03:53:28 UTC | RESTART_OK | book-ingest-queue |
-| 2026-12-22 03:53:28 UTC | RESTART_BOOK_INGEST | service not active — restarting |
-| 2026-12-22 03:52:28 UTC | RESTART_OK | book-ingest-queue |
-| 2026-12-22 03:52:28 UTC | RESTART_BOOK_INGEST | service not active — restarting |
+| 2026-12-22 04:05:32 UTC | RESTART_OK | book-ingest-queue |
+| 2026-12-22 04:05:32 UTC | RESTART_BOOK_INGEST | service not active — restarting |
+| 2026-12-22 04:04:32 UTC | RESTART_OK | book-ingest-queue |
+| 2026-12-22 04:04:32 UTC | RESTART_BOOK_INGEST | service not active — restarting |
+| 2026-12-22 04:03:31 UTC | RESTART_OK | book-ingest-queue |
+| 2026-12-22 04:03:31 UTC | RESTART_BOOK_INGEST | service not active — restarting |
+| 2026-12-22 04:02:31 UTC | RESTART_OK | book-ingest-queue |
+| 2026-12-22 04:02:31 UTC | RESTART_BOOK_INGEST | service not active — restarting |
+| 2026-12-22 04:01:31 UTC | RESTART_OK | book-ingest-queue |
+| 2026-12-22 04:01:31 UTC | RESTART_BOOK_INGEST | service not active — restarting |
 
 ## Current state
 
