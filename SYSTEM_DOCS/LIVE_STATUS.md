@@ -1,12 +1,12 @@
 # LIVE STATUS — auto-updated every 5 minutes
-> Last update: **2026-12-22 00:29:21 UTC**
+> Last update: **2026-12-22 00:34:33 UTC**
 
 ## Services
 | Service | Status |
 |---|---|
 | medical-rag-web | ✅ active |
-| transcription-queue | ⚠️ activating |
-| book-ingest-queue | ❌ inactive |
+| transcription-queue | ✅ active |
+| book-ingest-queue | ✅ active |
 | ttyd | ✅ active |
 | qdrant | ✅ healthy |
 | ollama | ✅ healthy |
@@ -26,17 +26,17 @@
 | Metric | Value |
 |---|---|
 | Current job | idle |
-| Queued | 0 |
+| Queued | 12 |
 | Done | 55 / 69 |
 | Vectors in nrt_video_transcripts | 250 |
 
 ## System
 | Metric | Value |
 |---|---|
-| RAM used | 14.72 GB / 32.86 GB (45%) |
-| CPU | 50.0% |
+| RAM used | 15.06 GB / 32.86 GB (46%) |
+| CPU | 56.4% |
 | Disk used | 184.8 GB / 322.3 GB (60%) |
-| Uptime | up 35 weeks, 3 days, 18 hours, 54 minutes |
+| Uptime | up 35 weeks, 3 days, 18 hours, 59 minutes |
 
 ## Recent markers
 _geen markers_
@@ -55,14 +55,14 @@ _geen markers_
 
 ## Queue log (last 10 lines)
 ```
-2026-12-22 00:29:18,900  INFO      Transcribing 3 segments for NRT_Fascial_Activation_Application_Method.mp4
-2026-12-22 00:29:19,067  INFO      DONE   nrt/NRT_Fascial_Activation_Application_Method.mp4  (0s, 3 segments)
-2026-12-22 00:29:19,067  WARNING   Transcript not found for ingestion: /root/medical-rag/data/transcripts/NRT_Fascial_Activation_Application_Method.json
-2026-12-22 00:29:19,398  INFO      START  nrt/NRT_Sports_Specific_or_Universal_Reset.mp4  (957 MB)
-2026-12-22 00:29:19,398  INFO      Using existing segments for NRT_Sports_Specific_or_Universal_Reset.mp4: 2 parts
-2026-12-22 00:29:19,398  INFO      Transcribing 2 segments for NRT_Sports_Specific_or_Universal_Reset.mp4
-2026-12-22 00:29:19,542  INFO      DONE   nrt/NRT_Sports_Specific_or_Universal_Reset.mp4  (0s, 2 segments)
-2026-12-22 00:29:19,543  WARNING   Transcript not found for ingestion: /root/medical-rag/data/transcripts/NRT_Sports_Specific_or_Universal_Reset.json
-2026-12-22 00:29:19,873  INFO      Queue empty — 13 video(s) processed. Exiting.
-2026-12-22 00:29:20,038  INFO      Transcription queue manager done
+2026-12-22 00:31:04,015  INFO      DONE   nrt/1.Upper_Body_Techniques.mp4  (0s, 4 segments)
+2026-12-22 00:31:04,016  WARNING   Transcript not found for ingestion: /root/medical-rag/data/transcripts/1.Upper_Body_Techniques.json
+2026-12-22 00:31:04,346  INFO      Queue paused (pause flag set) — waiting 30s
+2026-12-22 00:31:34,346  INFO      Queue paused (pause flag set) — waiting 30s
+2026-12-22 00:32:04,347  INFO      Queue paused (pause flag set) — waiting 30s
+2026-12-22 00:32:34,347  INFO      Queue paused (pause flag set) — waiting 30s
+2026-12-22 00:33:04,347  INFO      Queue paused (pause flag set) — waiting 30s
+2026-12-22 00:33:34,348  INFO      Queue paused (pause flag set) — waiting 30s
+2026-12-22 00:34:04,352  INFO      Queue paused (pause flag set) — waiting 30s
+2026-12-22 00:34:34,352  INFO      Queue paused (pause flag set) — waiting 30s
 ```
