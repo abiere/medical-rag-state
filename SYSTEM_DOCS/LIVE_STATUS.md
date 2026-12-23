@@ -1,5 +1,5 @@
 # LIVE STATUS — auto-updated every 5 minutes
-> Last update: **2026-12-23 16:02:23 UTC**
+> Last update: **2026-12-23 16:06:23 UTC**
 
 ## Services
 | Service | Status |
@@ -33,10 +33,10 @@
 ## System
 | Metric | Value |
 |---|---|
-| RAM used | 14.96 GB / 32.86 GB (46%) |
-| CPU | 50.1% |
+| RAM used | 18.69 GB / 32.86 GB (57%) |
+| CPU | 51.9% |
 | Disk used | 185.1 GB / 322.3 GB (60%) |
-| Uptime | up 35 weeks, 5 days, 10 hours, 27 minutes |
+| Uptime | up 35 weeks, 5 days, 10 hours, 31 minutes |
 
 ## Recent markers
 _geen markers_
@@ -55,14 +55,14 @@ _geen markers_
 
 ## Queue log (last 10 lines)
 ```
-2026-12-23 16:02:13,573  INFO      Transcribing 3 segments for NRT_Fascial_Activation_Application_Method.mp4
-2026-12-23 16:02:13,781  INFO      DONE   nrt/NRT_Fascial_Activation_Application_Method.mp4  (0s, 3 segments)
-2026-12-23 16:02:13,782  WARNING   Transcript not found for ingestion: /root/medical-rag/data/transcripts/NRT_Fascial_Activation_Application_Method.json
-2026-12-23 16:02:14,112  INFO      START  nrt/NRT_Sports_Specific_or_Universal_Reset.mp4  (957 MB)
-2026-12-23 16:02:14,113  INFO      Using existing segments for NRT_Sports_Specific_or_Universal_Reset.mp4: 2 parts
-2026-12-23 16:02:14,113  INFO      Transcribing 2 segments for NRT_Sports_Specific_or_Universal_Reset.mp4
-2026-12-23 16:02:14,260  INFO      DONE   nrt/NRT_Sports_Specific_or_Universal_Reset.mp4  (0s, 2 segments)
-2026-12-23 16:02:14,261  WARNING   Transcript not found for ingestion: /root/medical-rag/data/transcripts/NRT_Sports_Specific_or_Universal_Reset.json
-2026-12-23 16:02:14,641  INFO      Queue empty — 13 video(s) processed. Exiting.
-2026-12-23 16:02:14,806  INFO      Transcription queue manager done
+2026-12-23 16:06:28,035  INFO      START  nrt/Everything_Reset_Sequence_-_Part_1.mp4  (649 MB)
+2026-12-23 16:06:28,035  INFO      Using existing segments for Everything_Reset_Sequence_-_Part_1.mp4: 3 parts
+2026-12-23 16:06:28,035  INFO      Transcribing 3 segments for Everything_Reset_Sequence_-_Part_1.mp4
+2026-12-23 16:06:28,242  INFO      DONE   nrt/Everything_Reset_Sequence_-_Part_1.mp4  (0s, 3 segments)
+2026-12-23 16:06:28,243  WARNING   Transcript not found for ingestion: /root/medical-rag/data/transcripts/Everything_Reset_Sequence_-_Part_1.json
+2026-12-23 16:06:28,624  INFO      START  nrt/Everything_Reset_Sequence_-_Part_2.mp4  (499 MB)
+2026-12-23 16:06:28,624  INFO      Using existing segments for Everything_Reset_Sequence_-_Part_2.mp4: 3 parts
+2026-12-23 16:06:28,624  INFO      Transcribing 3 segments for Everything_Reset_Sequence_-_Part_2.mp4
+2026-12-23 16:06:28,842  INFO      DONE   nrt/Everything_Reset_Sequence_-_Part_2.mp4  (0s, 3 segments)
+2026-12-23 16:06:28,843  WARNING   Transcript not found for ingestion: /root/medical-rag/data/transcripts/Everything_Reset_Sequence_-_Part_2.json
 ```
