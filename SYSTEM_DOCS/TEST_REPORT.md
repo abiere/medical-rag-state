@@ -1,7 +1,7 @@
 # Test Report — Medical RAG
 
-**Datum:** 22-12-2026 00:00:59  
-**Duur:** 46.6s  
+**Datum:** 23-12-2026 00:01:05  
+**Duur:** 64.6s  
 **Uitslag:** ❌ MISLUKT  
 **Score:** 33/39 geslaagd
   (0 overgeslagen, 4 mislukt, 2 fouten)
@@ -12,31 +12,31 @@
 
 | Status | Test | Beschrijving | Tijd |
 |---|---|---|---|
-| ✅ PASS | `test_disk_space` | Vrije schijfruimte is groter dan 10 GB | 23 ms |
-| ✅ PASS | `test_docling_import` | Docling kan worden geïmporteerd (PDF-extractie backend) | 2 ms |
-| ✅ PASS | `test_ebooklib_import` | ebooklib kan worden geïmporteerd (EPUB-parser) | 1 ms |
-| ✅ PASS | `test_ollama_running` | Ollama draait op localhost:11434 en geeft HTTP 200 terug op /api/tags | 21 ms |
-| ✅ PASS | `test_qdrant_client_import` | qdrant_client kan worden geïmporteerd (vector store client) | 1815 ms |
-| ✅ PASS | `test_qdrant_running` | Qdrant draait op localhost:6333 en geeft HTTP 200 terug op /healthz | 10 ms |
+| ✅ PASS | `test_disk_space` | Vrije schijfruimte is groter dan 10 GB | 16 ms |
+| ✅ PASS | `test_docling_import` | Docling kan worden geïmporteerd (PDF-extractie backend) | 3 ms |
+| ✅ PASS | `test_ebooklib_import` | ebooklib kan worden geïmporteerd (EPUB-parser) | 6 ms |
+| ✅ PASS | `test_ollama_running` | Ollama draait op localhost:11434 en geeft HTTP 200 terug op /api/tags | 26 ms |
+| ✅ PASS | `test_qdrant_client_import` | qdrant_client kan worden geïmporteerd (vector store client) | 3101 ms |
+| ✅ PASS | `test_qdrant_running` | Qdrant draait op localhost:6333 en geeft HTTP 200 terug op /healthz | 3 ms |
 | ✅ PASS | `test_ram_available` | Beschikbaar werkgeheugen is groter dan 4 GB | 0 ms |
-| ✅ PASS | `test_sentence_transformers_import` | sentence_transformers kan worden geïmporteerd (embedding model) | 12495 ms |
+| ✅ PASS | `test_sentence_transformers_import` | sentence_transformers kan worden geïmporteerd (embedding model) | 17664 ms |
 
 ## PipelineTests
 
 | Status | Test | Beschrijving | Tijd |
 |---|---|---|---|
-| ✅ PASS | `test_embedding_generation` | BAAI/bge-large-en-v1.5 genereert vectoren van precies 1024 dimensies | 7217 ms |
-| ✅ PASS | `test_epub_parsing` | EPUB-bestand kan worden geparsed; hoofdstuktekst is terug te vinden | 111 ms |
-| ✅ PASS | `test_pdf_text_extraction` | PDF-tekst kan worden geëxtraheerd; page_number veld is aanwezig in resultaat | 6126 ms |
-| ✅ PASS | `test_qdrant_insert_retrieve` | Vector kan worden ingevoegd in Qdrant en teruggehaald via payload-filter | 171 ms |
+| ✅ PASS | `test_embedding_generation` | BAAI/bge-large-en-v1.5 genereert vectoren van precies 1024 dimensies | 18588 ms |
+| ✅ PASS | `test_epub_parsing` | EPUB-bestand kan worden geparsed; hoofdstuktekst is terug te vinden | 125 ms |
+| ✅ PASS | `test_pdf_text_extraction` | PDF-tekst kan worden geëxtraheerd; page_number veld is aanwezig in resultaat | 6954 ms |
+| ✅ PASS | `test_qdrant_insert_retrieve` | Vector kan worden ingevoegd in Qdrant en teruggehaald via payload-filter | 202 ms |
 
 ## QualityTests
 
 | Status | Test | Beschrijving | Tijd |
 |---|---|---|---|
-| ✅ PASS | `test_corrupt_pdf_detection` | Beschadigde PDF wordt afgehandeld zonder crash (graceful error handling) | 36 ms |
-| ✅ PASS | `test_figure_detection` | Docling detecteert een ingebedde afbeelding in een PDF | 2600 ms |
-| ✅ PASS | `test_page_count_extraction` | Paginatelling van een 3-pagina PDF klopt met de verwachte waarde van 3 | 90 ms |
+| ✅ PASS | `test_corrupt_pdf_detection` | Beschadigde PDF wordt afgehandeld zonder crash (graceful error handling) | 38 ms |
+| ✅ PASS | `test_figure_detection` | Docling detecteert een ingebedde afbeelding in een PDF | 2699 ms |
+| ✅ PASS | `test_page_count_extraction` | Paginatelling van een 3-pagina PDF klopt met de verwachte waarde van 3 | 103 ms |
 
 ## IntegrationTests
 
@@ -46,21 +46,21 @@
 | ✅ PASS | `test_book_metadata_vision_imports` | book_metadata_vision importeert correct en ISBN validatie werkt | 4 ms |
 | ✅ PASS | `test_books_dir_exists` | De books/ map bestaat en is beschrijfbaar | 0 ms |
 | ✅ PASS | `test_data_json_files_valid` | Metadata JSON-bestanden bestaan en zijn geldig leesbaar | 1 ms |
-| ✅ PASS | `test_docker_compose_present` | docker-compose.yml is aanwezig en bevat qdrant en ollama services | 1 ms |
-| ✅ PASS | `test_images_prio_dropdown_unicode` | Prioriteit dropdown gebruikt class-check, niet fragiele textContent/unicode vergelijking | 586 ms |
+| ✅ PASS | `test_docker_compose_present` | docker-compose.yml is aanwezig en bevat qdrant en ollama services | 0 ms |
+| ✅ PASS | `test_images_prio_dropdown_unicode` | Prioriteit dropdown gebruikt class-check, niet fragiele textContent/unicode vergelijking | 353 ms |
 | ✅ PASS | `test_ingest_transcript_executable` | scripts/ingest_transcript.py bestaat en is uitvoerbaar | 0 ms |
-| ✅ PASS | `test_js_no_literal_newlines_images` | Geen literale newlines in JS string literals op /images | 93 ms |
-| ✅ PASS | `test_js_no_literal_newlines_library` | Geen literale newlines in JS string literals op /library — veroorzaken SyntaxError | 126 ms |
-| ✅ PASS | `test_js_no_literal_newlines_videos` | Geen literale newlines in JS string literals op /videos | 3413 ms |
-| 💥 ERROR | `test_logs_transcription_queue_endpoint` | /logs/transcription_queue returns JSON with non-empty lines list | 5028 ms |
+| ✅ PASS | `test_js_no_literal_newlines_images` | Geen literale newlines in JS string literals op /images | 60 ms |
+| ✅ PASS | `test_js_no_literal_newlines_library` | Geen literale newlines in JS string literals op /library — veroorzaken SyntaxError | 113 ms |
+| ✅ PASS | `test_js_no_literal_newlines_videos` | Geen literale newlines in JS string literals op /videos | 2992 ms |
+| 💥 ERROR | `test_logs_transcription_queue_endpoint` | /logs/transcription_queue returns JSON with non-empty lines list | 5008 ms |
 | ✅ PASS | `test_no_quotes_in_event_handler_attrs` | Verify no JS event handlers in rendered HTML contain empty string
         literals ('') that cause SyntaxError. Strips <script> blocks first so
         JS source code with template literals is not scanned as HTML attributes.
         Catches the category of bug that broke /library (oninput with '' in
-        f-string attribute). | 6401 ms |
-| ✅ PASS | `test_ollama_model_loaded` | llama3.1:8b model is geladen in Ollama | 100 ms |
-| ✅ PASS | `test_qdrant_collections_endpoint` | Qdrant /collections geeft geldige JSON terug met 'result.collections' veld | 51 ms |
-| ✅ PASS | `test_queue_file_valid` | Queue file exists and is valid JSON list | 2 ms |
+        f-string attribute). | 6339 ms |
+| ✅ PASS | `test_ollama_model_loaded` | llama3.1:8b model is geladen in Ollama | 122 ms |
+| ✅ PASS | `test_qdrant_collections_endpoint` | Qdrant /collections geeft geldige JSON terug met 'result.collections' veld | 47 ms |
+| ✅ PASS | `test_queue_file_valid` | Queue file exists and is valid JSON list | 1 ms |
 | ✅ PASS | `test_scripts_present` | Alle vereiste scripts zijn aanwezig in scripts/ | 2 ms |
 | 💥 ERROR | `test_status_endpoint_valid` | Status endpoint returns a valid status value for a QAT video | 7 ms |
 | ❌ FAIL | `test_status_snapshot_endpoint` | /status/snapshot returns valid JSON with services.qdrant field | 2 ms |
