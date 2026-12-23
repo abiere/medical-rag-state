@@ -1,11 +1,11 @@
 # LIVE STATUS — auto-updated every 5 minutes
-> Last update: **2026-12-23 08:16:17 UTC**
+> Last update: **2026-12-23 08:25:49 UTC**
 
 ## Services
 | Service | Status |
 |---|---|
 | medical-rag-web | ✅ active |
-| transcription-queue | ⚠️ activating |
+| transcription-queue | ✅ active |
 | book-ingest-queue | ❌ inactive |
 | ttyd | ✅ active |
 | qdrant | ✅ healthy |
@@ -26,17 +26,17 @@
 | Metric | Value |
 |---|---|
 | Current job | idle |
-| Queued | 12 |
+| Queued | 4 |
 | Done | 55 / 69 |
 | Vectors in nrt_video_transcripts | 250 |
 
 ## System
 | Metric | Value |
 |---|---|
-| RAM used | 14.9 GB / 32.86 GB (45%) |
-| CPU | 55.8% |
+| RAM used | 14.14 GB / 32.86 GB (43%) |
+| CPU | 56.2% |
 | Disk used | 185.1 GB / 322.3 GB (60%) |
-| Uptime | up 35 weeks, 5 days, 2 hours, 40 minutes |
+| Uptime | up 35 weeks, 5 days, 2 hours, 50 minutes |
 
 ## Recent markers
 _geen markers_
@@ -55,14 +55,14 @@ _geen markers_
 
 ## Queue log (last 10 lines)
 ```
-2026-12-23 08:16:21,634  INFO      START  nrt/Miraculous_Sequence_-_Part_1.mp4  (689 MB)
-2026-12-23 08:16:21,634  INFO      Using existing segments for Miraculous_Sequence_-_Part_1.mp4: 2 parts
-2026-12-23 08:16:21,635  INFO      Transcribing 2 segments for Miraculous_Sequence_-_Part_1.mp4
-2026-12-23 08:16:21,761  INFO      DONE   nrt/Miraculous_Sequence_-_Part_1.mp4  (0s, 2 segments)
-2026-12-23 08:16:21,762  WARNING   Transcript not found for ingestion: /root/medical-rag/data/transcripts/Miraculous_Sequence_-_Part_1.json
-2026-12-23 08:16:22,092  INFO      START  nrt/Miraculous_Sequence_-_Part_2.mp4  (664 MB)
-2026-12-23 08:16:22,093  INFO      Using existing segments for Miraculous_Sequence_-_Part_2.mp4: 2 parts
-2026-12-23 08:16:22,093  INFO      Transcribing 2 segments for Miraculous_Sequence_-_Part_2.mp4
-2026-12-23 08:16:22,251  INFO      DONE   nrt/Miraculous_Sequence_-_Part_2.mp4  (0s, 2 segments)
-2026-12-23 08:16:22,252  WARNING   Transcript not found for ingestion: /root/medical-rag/data/transcripts/Miraculous_Sequence_-_Part_2.json
+2026-12-23 08:25:51,616  INFO      Transcribing 3 segments for NRT_Fascial_Activation_Application_Method.mp4
+2026-12-23 08:25:51,840  INFO      DONE   nrt/NRT_Fascial_Activation_Application_Method.mp4  (0s, 3 segments)
+2026-12-23 08:25:51,840  WARNING   Transcript not found for ingestion: /root/medical-rag/data/transcripts/NRT_Fascial_Activation_Application_Method.json
+2026-12-23 08:25:52,175  INFO      START  nrt/NRT_Sports_Specific_or_Universal_Reset.mp4  (957 MB)
+2026-12-23 08:25:52,176  INFO      Using existing segments for NRT_Sports_Specific_or_Universal_Reset.mp4: 2 parts
+2026-12-23 08:25:52,176  INFO      Transcribing 2 segments for NRT_Sports_Specific_or_Universal_Reset.mp4
+2026-12-23 08:25:52,328  INFO      DONE   nrt/NRT_Sports_Specific_or_Universal_Reset.mp4  (0s, 2 segments)
+2026-12-23 08:25:52,334  WARNING   Transcript not found for ingestion: /root/medical-rag/data/transcripts/NRT_Sports_Specific_or_Universal_Reset.json
+2026-12-23 08:25:52,666  INFO      Queue empty — 13 video(s) processed. Exiting.
+2026-12-23 08:25:52,831  INFO      Transcription queue manager done
 ```
