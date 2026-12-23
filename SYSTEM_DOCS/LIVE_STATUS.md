@@ -1,5 +1,5 @@
 # LIVE STATUS — auto-updated every 5 minutes
-> Last update: **2026-12-23 08:11:15 UTC**
+> Last update: **2026-12-23 08:16:17 UTC**
 
 ## Services
 | Service | Status |
@@ -26,7 +26,7 @@
 | Metric | Value |
 |---|---|
 | Current job | idle |
-| Queued | 0 |
+| Queued | 12 |
 | Done | 55 / 69 |
 | Vectors in nrt_video_transcripts | 250 |
 
@@ -34,9 +34,9 @@
 | Metric | Value |
 |---|---|
 | RAM used | 14.9 GB / 32.86 GB (45%) |
-| CPU | 50.1% |
+| CPU | 55.8% |
 | Disk used | 185.1 GB / 322.3 GB (60%) |
-| Uptime | up 35 weeks, 5 days, 2 hours, 35 minutes |
+| Uptime | up 35 weeks, 5 days, 2 hours, 40 minutes |
 
 ## Recent markers
 _geen markers_
@@ -55,14 +55,14 @@ _geen markers_
 
 ## Queue log (last 10 lines)
 ```
-2026-12-23 08:10:49,822  INFO      Queue empty — 13 video(s) processed. Exiting.
-2026-12-23 08:10:49,987  INFO      Transcription queue manager done
-2026-12-23 08:11:20,237  INFO      ────────────────────────────────────────────────────────────
-2026-12-23 08:11:20,237  INFO      Transcription queue manager started
-2026-12-23 08:11:20,238  INFO      Startup scan: 13 untranscribed video(s) found, 13 new entry/entries added to queue
-2026-12-23 08:11:20,239  INFO      START  nrt/1.Upper_Body_Techniques.mp4  (525 MB)
-2026-12-23 08:11:20,239  INFO      Using existing segments for 1.Upper_Body_Techniques.mp4: 4 parts
-2026-12-23 08:11:20,239  INFO      Transcribing 4 segments for 1.Upper_Body_Techniques.mp4
-2026-12-23 08:11:20,517  INFO      DONE   nrt/1.Upper_Body_Techniques.mp4  (0s, 4 segments)
-2026-12-23 08:11:20,518  WARNING   Transcript not found for ingestion: /root/medical-rag/data/transcripts/1.Upper_Body_Techniques.json
+2026-12-23 08:16:21,634  INFO      START  nrt/Miraculous_Sequence_-_Part_1.mp4  (689 MB)
+2026-12-23 08:16:21,634  INFO      Using existing segments for Miraculous_Sequence_-_Part_1.mp4: 2 parts
+2026-12-23 08:16:21,635  INFO      Transcribing 2 segments for Miraculous_Sequence_-_Part_1.mp4
+2026-12-23 08:16:21,761  INFO      DONE   nrt/Miraculous_Sequence_-_Part_1.mp4  (0s, 2 segments)
+2026-12-23 08:16:21,762  WARNING   Transcript not found for ingestion: /root/medical-rag/data/transcripts/Miraculous_Sequence_-_Part_1.json
+2026-12-23 08:16:22,092  INFO      START  nrt/Miraculous_Sequence_-_Part_2.mp4  (664 MB)
+2026-12-23 08:16:22,093  INFO      Using existing segments for Miraculous_Sequence_-_Part_2.mp4: 2 parts
+2026-12-23 08:16:22,093  INFO      Transcribing 2 segments for Miraculous_Sequence_-_Part_2.mp4
+2026-12-23 08:16:22,251  INFO      DONE   nrt/Miraculous_Sequence_-_Part_2.mp4  (0s, 2 segments)
+2026-12-23 08:16:22,252  WARNING   Transcript not found for ingestion: /root/medical-rag/data/transcripts/Miraculous_Sequence_-_Part_2.json
 ```
