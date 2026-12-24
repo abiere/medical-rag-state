@@ -1,5 +1,5 @@
 # LIVE STATUS — auto-updated every 5 minutes
-> Last update: **2026-12-24 15:09:25 UTC**
+> Last update: **2026-12-24 15:14:27 UTC**
 
 ## Services
 | Service | Status |
@@ -25,18 +25,18 @@
 ## Video Transcription
 | Metric | Value |
 |---|---|
-| Current job | idle |
-| Queued | 0 |
+| Current job | `1.Upper_Body_Techniques.mp4` |
+| Queued | 13 |
 | Done | 55 / 69 |
 | Vectors in nrt_video_transcripts | 250 |
 
 ## System
 | Metric | Value |
 |---|---|
-| RAM used | 15.08 GB / 32.86 GB (46%) |
-| CPU | 50.1% |
+| RAM used | 17.54 GB / 32.86 GB (53%) |
+| CPU | 53.6% |
 | Disk used | 185.3 GB / 322.3 GB (60%) |
-| Uptime | up 35 weeks, 6 days, 9 hours, 34 minutes |
+| Uptime | up 35 weeks, 6 days, 9 hours, 39 minutes |
 
 ## Recent markers
 _geen markers_
@@ -55,14 +55,14 @@ _geen markers_
 
 ## Queue log (last 10 lines)
 ```
-2026-12-24 15:09:30,223  INFO      Transcription queue manager started
-2026-12-24 15:09:30,224  INFO      Startup scan: 13 untranscribed video(s) found, 13 new entry/entries added to queue
-2026-12-24 15:09:30,225  INFO      START  nrt/1.Upper_Body_Techniques.mp4  (525 MB)
-2026-12-24 15:09:30,225  INFO      Using existing segments for 1.Upper_Body_Techniques.mp4: 4 parts
-2026-12-24 15:09:30,225  INFO      Transcribing 4 segments for 1.Upper_Body_Techniques.mp4
-2026-12-24 15:09:30,499  INFO      DONE   nrt/1.Upper_Body_Techniques.mp4  (0s, 4 segments)
-2026-12-24 15:09:30,500  WARNING   Transcript not found for ingestion: /root/medical-rag/data/transcripts/1.Upper_Body_Techniques.json
-2026-12-24 15:09:30,831  INFO      START  nrt/2021_Demos_Finding_and_Fixing_the_Glitch__Sports_Specific_Reset__and_Advanced_SC.mp4  (1060 MB)
-2026-12-24 15:09:30,831  INFO      Using existing segments for 2021_Demos_Finding_and_Fixing_the_Glitch__Sports_Specific_Reset__and_Advanced_SC.mp4: 2 parts
-2026-12-24 15:09:30,831  INFO      Transcribing 2 segments for 2021_Demos_Finding_and_Fixing_the_Glitch__Sports_Specific_Reset__and_Advanced_SC.mp4
+2026-12-24 15:14:32,146  INFO      DONE   nrt/Miraculous_Sequence_-_Part_1.mp4  (0s, 2 segments)
+2026-12-24 15:14:32,147  WARNING   Transcript not found for ingestion: /root/medical-rag/data/transcripts/Miraculous_Sequence_-_Part_1.json
+2026-12-24 15:14:32,482  INFO      START  nrt/Miraculous_Sequence_-_Part_2.mp4  (664 MB)
+2026-12-24 15:14:32,484  INFO      Using existing segments for Miraculous_Sequence_-_Part_2.mp4: 2 parts
+2026-12-24 15:14:32,484  INFO      Transcribing 2 segments for Miraculous_Sequence_-_Part_2.mp4
+2026-12-24 15:14:32,632  INFO      DONE   nrt/Miraculous_Sequence_-_Part_2.mp4  (0s, 2 segments)
+2026-12-24 15:14:32,633  WARNING   Transcript not found for ingestion: /root/medical-rag/data/transcripts/Miraculous_Sequence_-_Part_2.json
+2026-12-24 15:14:32,965  INFO      START  nrt/NRT_Brain_Reset_plus_NRT_Correction_for_Congested_or_Blocked_Meridian_Flows.mp4  (990 MB)
+2026-12-24 15:14:32,969  INFO      Using existing segments for NRT_Brain_Reset_plus_NRT_Correction_for_Congested_or_Blocked_Meridian_Flows.mp4: 2 parts
+2026-12-24 15:14:32,969  INFO      Transcribing 2 segments for NRT_Brain_Reset_plus_NRT_Correction_for_Congested_or_Blocked_Meridian_Flows.mp4
 ```
