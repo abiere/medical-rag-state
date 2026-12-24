@@ -1,5 +1,5 @@
 # LIVE STATUS — auto-updated every 5 minutes
-> Last update: **2026-12-24 16:46:05 UTC**
+> Last update: **2026-12-24 16:51:07 UTC**
 
 ## Services
 | Service | Status |
@@ -26,7 +26,7 @@
 | Metric | Value |
 |---|---|
 | Current job | idle |
-| Queued | 0 |
+| Queued | 12 |
 | Done | 55 / 69 |
 | Vectors in nrt_video_transcripts | 250 |
 
@@ -34,9 +34,9 @@
 | Metric | Value |
 |---|---|
 | RAM used | 15.09 GB / 32.86 GB (46%) |
-| CPU | 51.1% |
+| CPU | 56.8% |
 | Disk used | 185.3 GB / 322.3 GB (60%) |
-| Uptime | up 35 weeks, 6 days, 11 hours, 10 minutes |
+| Uptime | up 35 weeks, 6 days, 11 hours, 15 minutes |
 
 ## Recent markers
 _geen markers_
@@ -55,14 +55,14 @@ _geen markers_
 
 ## Queue log (last 10 lines)
 ```
-2026-12-24 16:46:09,977  INFO      START  nrt/Everything_Reset_Sequence_-_Part_3.mp4  (565 MB)
-2026-12-24 16:46:09,977  INFO      Using existing segments for Everything_Reset_Sequence_-_Part_3.mp4: 2 parts
-2026-12-24 16:46:09,977  INFO      Transcribing 2 segments for Everything_Reset_Sequence_-_Part_3.mp4
-2026-12-24 16:46:10,133  INFO      DONE   nrt/Everything_Reset_Sequence_-_Part_3.mp4  (0s, 2 segments)
-2026-12-24 16:46:10,134  WARNING   Transcript not found for ingestion: /root/medical-rag/data/transcripts/Everything_Reset_Sequence_-_Part_3.json
-2026-12-24 16:46:10,465  INFO      START  nrt/Everything_Reset_Sequence_-_Part_4.mp4  (690 MB)
-2026-12-24 16:46:10,465  INFO      Using existing segments for Everything_Reset_Sequence_-_Part_4.mp4: 3 parts
-2026-12-24 16:46:10,466  INFO      Transcribing 3 segments for Everything_Reset_Sequence_-_Part_4.mp4
-2026-12-24 16:46:10,685  INFO      DONE   nrt/Everything_Reset_Sequence_-_Part_4.mp4  (0s, 3 segments)
-2026-12-24 16:46:10,686  WARNING   Transcript not found for ingestion: /root/medical-rag/data/transcripts/Everything_Reset_Sequence_-_Part_4.json
+2026-12-24 16:51:11,646  INFO      START  nrt/Miraculous_Sequence_-_Part_1.mp4  (689 MB)
+2026-12-24 16:51:11,646  INFO      Using existing segments for Miraculous_Sequence_-_Part_1.mp4: 2 parts
+2026-12-24 16:51:11,646  INFO      Transcribing 2 segments for Miraculous_Sequence_-_Part_1.mp4
+2026-12-24 16:51:11,780  INFO      DONE   nrt/Miraculous_Sequence_-_Part_1.mp4  (0s, 2 segments)
+2026-12-24 16:51:11,781  WARNING   Transcript not found for ingestion: /root/medical-rag/data/transcripts/Miraculous_Sequence_-_Part_1.json
+2026-12-24 16:51:12,112  INFO      START  nrt/Miraculous_Sequence_-_Part_2.mp4  (664 MB)
+2026-12-24 16:51:12,113  INFO      Using existing segments for Miraculous_Sequence_-_Part_2.mp4: 2 parts
+2026-12-24 16:51:12,113  INFO      Transcribing 2 segments for Miraculous_Sequence_-_Part_2.mp4
+2026-12-24 16:51:12,266  INFO      DONE   nrt/Miraculous_Sequence_-_Part_2.mp4  (0s, 2 segments)
+2026-12-24 16:51:12,267  WARNING   Transcript not found for ingestion: /root/medical-rag/data/transcripts/Miraculous_Sequence_-_Part_2.json
 ```
